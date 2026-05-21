@@ -1,0 +1,30 @@
+<div class="table-page">
+    <h2>רשימת מוצרים</h2>
+
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>מזהה</th>
+                    <th>שם המוצר</th>
+                    <th>מחיר</th>
+                    <th>תאריך</th>
+                    <th>במלאי</th>
+                    <th>תיאור</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (product of products; track product.id) {
+                <tr>
+                    <td>{{ product.id }}</td>
+                    <td><strong>{{ product.name }}</strong></td>
+                    <td>₪{{ product.price }}</td>
+                    <td>{{ product.releaseDate | date:'dd/MM/yyyy' }}</td>
+                    <td>{{ product.inStock ? 'כן' : 'לא' }}</td>
+                    <td>{{ product.description }}</td>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
