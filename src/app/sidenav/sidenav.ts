@@ -8,4 +8,4 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './sidenav.css',
 })
 
-export class Sidenav { }
+export class SidenavComponent { }
