@@ -12,20 +12,7 @@
             <tr>
                 @for (col of columns(); track col.key) {
                 <td>
-                    @switch (col.type) {
-                    @case ('currency') {
-                    {{ row[col.key] | currency }}
-                    }
-                    @case ('date') {
-                    {{ row[col.key] | date:'dd/MM/yyyy' }}
-                    }
-                    @case ('boolean') {
-                    {{ row[col.key] ? 'yes' : 'no' }}
-                    }
-                    @default {
-                    {{ row[col.key] }}
-                    }
-                    }
+                    <app-table-cell [value]="row[col.key]" [type]="col.type" [options]="col.options"></app-table-cell>
                 </td>
                 }
             </tr>

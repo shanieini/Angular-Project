@@ -1,14 +1,10 @@
-import { Component, input } from '@angular/core';
-import { GenericTableComponent, TableColumn } from '../table/table';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-page',
-  imports: [GenericTableComponent],
+  imports: [],
   templateUrl: './page.html',
   styleUrl: './page.css',
 })
 
-export class PageComponent {
-  data = input<any[]>([]);
-  columns = input<TableColumn[]>([]);
-}
+export class PageComponent { }

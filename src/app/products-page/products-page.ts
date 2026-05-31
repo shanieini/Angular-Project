@@ -1,29 +1,23 @@
 import { Component } from '@angular/core';
-import { TableColumn } from '../table/table';
+import { TableColumn, GenericTableComponent } from '../table/table';
+import { columnsConfig } from './config';
 import { PageComponent } from '../page/page'
 
 @Component({
   selector: 'app-products-page',
   standalone: true,
-  imports: [PageComponent],
+  imports: [PageComponent, GenericTableComponent],
   templateUrl: './products-page.html',
 })
 
 export class ProductsPageComponent {
-  productColumns: TableColumn[] = [
-    { key: 'id', label: 'ID' },
-    { key: 'name', label: 'Product Name' },
-    { key: 'price', label: 'Price', type: 'currency' },
-    { key: 'releaseDate', label: 'Release Date', type: 'date' },
-    { key: 'inStock', label: 'In Stock', type: 'boolean' },
-    { key: 'description', label: 'Description' }
-  ];
+  productColumns = columnsConfig.columns as TableColumn[];
 
   products = [
     {
       id: 1,
       name: 'Dell Laptop',
-      price: 4500,
+      price: 45000000,
       releaseDate: new Date('2026-01-15'),
       inStock: true,
       description: 'Powerful laptop for developers, featuring a high-end processor and fast SSD.'

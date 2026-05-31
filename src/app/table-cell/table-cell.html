@@ -1,0 +1,17 @@
+@switch (type()) {
+@case ('currency') {
+{{ formatCurrency(value()) }}
+}
+@case ('date') {
+{{ value() | date:'dd/MM/yyyy' }}
+}
+@case ('boolean') {
+{{ value() ? 'yes' : 'no' }}
+}
+@case ('number') {
+{{ shortenNumber(value()) }}
+}
+@default {
+{{ value() }}
+}
+}
