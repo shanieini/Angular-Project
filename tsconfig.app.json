@@ -4,6 +4,7 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "outDir": "./out-tsc/app",
+    "rootDir": "./src", // <-- זו השורה שהוספנו ופותרת את השגיאה!
     "types": []
   },
   "include": [

@@ -1,0 +1,22 @@
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                @for (col of columns(); track col.key) {
+                <th>{{ col.label }}</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @for (row of data(); track row.id) {
+            <tr>
+                @for (col of columns(); track col.key) {
+                <td>
+                    <app-table-cell [value]="row[col.key]" [type]="col.type" [options]="col.options"></app-table-cell>
+                </td>
+                }
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>
