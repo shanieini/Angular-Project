@@ -5,7 +5,7 @@ import { TableCellComponent } from '../table-cell/table-cell'
 export interface TableColumn {
   key: string;
   label: string;
-  type?: 'text' | 'currency' | 'date' | 'boolean' | 'number';
+  type?: 'text' | 'number' | 'date' | 'boolean';
   options?: {
     displayCurrencySymbol?: string;
     displayShortenNumber?: boolean;

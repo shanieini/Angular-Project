@@ -1,20 +1,20 @@
-export const columnsConfig = {
+export const tableConfig = {
     "columns": [
         { "key": "id", "label": "ID", "type": "text" },
         { "key": "name", "label": "Name", "type": "text" },
         {
             "key": "price",
             "label": "Price",
-            "type": "currency",
+            "type": "number",
             "options": {
                 "displayCurrencySymbol": "$",
-                "displayShortenNumber": true
+                "displayShortenNumber": false
             }
         },
         {
             "key": "inStock",
             "label": "In Stock",
-            "type": "number",
+            "type": "boolean",
         },
         { "key": "releaseDate", "label": "Release Date", "type": "date" },
         { "key": "description", "label": "Description", "type": "text" }

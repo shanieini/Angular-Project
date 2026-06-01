@@ -10,7 +10,7 @@ import { CommonModule } from '@angular/common';
 })
 export class TableCellComponent {
   value = input<any>(null);
-  type = input<'text' | 'currency' | 'date' | 'boolean' | 'number' | undefined>(undefined);
+  type = input<'text' | 'number' | 'date' | 'boolean' | undefined>(undefined);
   options = input<{ displayCurrencySymbol?: string; displayShortenNumber?: boolean } | undefined>(undefined);
 
   shortenNumber(val: number): string {

@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { TableColumn, GenericTableComponent } from '../table/table';
-import { columnsConfig } from './config';
+import { tableConfig } from './config';
 import { PageComponent } from '../page/page'
 
 @Component({
@@ -11,7 +11,7 @@ import { PageComponent } from '../page/page'
 })
 
 export class ProductsPageComponent {
-  productColumns = columnsConfig.columns as TableColumn[];
+  productColumns = tableConfig.columns as TableColumn[];
 
   products = [
     {

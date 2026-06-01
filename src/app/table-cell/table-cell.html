@@ -1,5 +1,5 @@
 @switch (type()) {
-@case ('currency') {
+@case ('number') {
 {{ formatCurrency(value()) }}
 }
 @case ('date') {
@@ -7,9 +7,6 @@
 }
 @case ('boolean') {
 {{ value() ? 'yes' : 'no' }}
-}
-@case ('number') {
-{{ shortenNumber(value()) }}
 }
 @default {
 {{ value() }}
